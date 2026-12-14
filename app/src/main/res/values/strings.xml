@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Devtools</string>
+    <string name="tools_screen_title">Devtools</string>
+    <string name="tool_radio_info_title">Radio Info</string>
+    <string name="tool_radio_info_subtitle">Select SIM network &amp; antenna</string>
+    <string name="tool_radio_info_unavailable">Hidden Radio Info settings are unavailable or restricted on this device.</string>
+</resources>

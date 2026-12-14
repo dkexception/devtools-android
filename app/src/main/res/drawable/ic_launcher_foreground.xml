@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.72"
+        android:scaleY="0.72"
+        android:translateX="15.12"
+        android:translateY="15.12">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M30,25C24,25 23,30 23,35L23,46C23,50 20,54 20,54C20,54 23,58 23,62L23,73C23,78 24,83 30,83"
+            android:strokeWidth="3.2"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M78,25C84,25 85,30 85,35L85,46C85,50 88,54 88,54C88,54 85,58 85,62L85,73C85,78 84,83 78,83"
+            android:strokeWidth="3.2"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M44,25L64,25A7,7 0,0 1,71 32L71,76A7,7 0,0 1,64 83L44,83A7,7 0,0 1,37 76L37,32A7,7 0,0 1,44 25z"
+            android:strokeWidth="2.5"
+            android:strokeColor="#FFFFFF" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M49,29.5L59,29.5"
+            android:strokeWidth="1.5"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#3DDC84"
+            android:pathData="M64.42,39.34A6.82,6.82 82.23,1 0,67.96 42.31L64.17,46.83L60.63,43.86Z" />
+        <path
+            android:fillColor="#3DDC84"
+            android:pathData="M57.77,46.95l3.86,3.24l-10.8,12.87l-3.86,-3.24z" />
+        <path
+            android:fillColor="#3DDC84"
+            android:fillType="evenOdd"
+            android:pathData="M51.36,68.3A6.3,6.3 109.09,1 0,41.71 60.2A6.3,6.3 109.09,1 0,51.36 68.3ZM48.31,65.73A2.31,2.31 85,1 1,44.77 62.77A2.31,2.31 85,1 1,48.31 65.73Z" />
+    </group>
+</vector>
